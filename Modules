@@ -1,0 +1,28 @@
+# Program 1: employee.py
+
+employee = {
+    101: {"name": "Arun", "department": "HR", "salary": 25000},
+    102: {"name": "Priya", "department": "IT", "salary": 35000},
+    103: {"name": "Rahul", "department": "Finance", "salary": 30000}
+}
+
+def display_employee():
+    print("\nEMPLOYEE DETAILS")
+    print("----------------")
+
+    for emp_id, details in employee.items():
+        print("\nEmployee ID:", emp_id)
+        print("Name:", details["name"])
+        print("Department:", details["department"])
+        print("Salary:", details["salary"])
+# Program 2: main.py
+
+import employee
+
+print("==============================")
+print("   EMPLOYEE MANAGEMENT SYSTEM")
+print("==============================")
+
+employee.display_employee()
+
+print("\nProgram executed successfully!")
